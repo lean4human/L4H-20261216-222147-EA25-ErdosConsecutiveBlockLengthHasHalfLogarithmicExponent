@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222147-EA25-ErdosConsecutiveBlockLengthHasHalfLogarithmicExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3165e31dc98bbd7e9c9379a2a04649b5d1d42bc23ac4c7e30f364d0b4c99876e",
+      "source": {
+        "revision": "21eee68e5c5e75efed35ca9e88ddb9930c62ed4c",
+        "path": "README.md",
+        "sha256": "6a5e6d751be60bb60ec3aa1be0e0b15caa3091a1dbe5bcfd465f32bafdc51640",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "1976 paper, printed p. 273 (PDF p. 3), definition of the least predecessor and equation (7). The fixed Erdős Problems entry #962 states the equivalent maximal-length question.",
+        "prior_credit": "Erdős stated a lower bound in 1965 and gave an argument for a stronger lower bound in 1976, when he also reported an upper bound with a saving below the square-root scale. Quanyu Tang proved the stated lower bound with its explicit leading constant. Terence Tao gave a short proof of the square-root-scale upper bound. Thomas F. Bloom presents the longest-length formulation in the Erdős Problems index."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that, for every real $\\varepsilon>0$, all sufficiently large integers $n$ satisfy the following inequality?\n\n$$\n\\log K(n)\\le(\\log n)^{1/2+\\varepsilon}\n$$",
+          "title": "Erdős Problem 962 on the logarithmic growth of consecutive blocks with large prime factors",
+          "value": "This formalizes the explicit logarithmic scale in Erdős’s conjecture on the earliest occurrence of a qualifying block."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否对所有充分大的整数 $n$ 都满足下列不等式？\n\n$$\n\\log K(n)\\le(\\log n)^{1/2+\\varepsilon}\n$$",
+          "title": "埃尔德什第 962 题中各项含大素因子的最长连续区段的对数增长猜想",
+          "value": "这一命题把埃尔德什对合格区段首次出现位置的猜想写成关于最长段长对数的明确上界。"
+        }
+      }
+    }
+  }
 }
