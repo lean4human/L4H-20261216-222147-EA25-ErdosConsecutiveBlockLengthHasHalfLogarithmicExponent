@@ -1,3 +1,23 @@
+# Erdős Problem 962 on the logarithmic growth of consecutive blocks with large prime factors
+
+## Original statement
+
+Is it true that, for every real $\varepsilon>0$, all sufficiently large integers $n$ satisfy the following inequality?
+
+$$
+\log K(n)\le(\log n)^{1/2+\varepsilon}
+$$
+
+## Source or original work
+
+Paul Erdős, Problems and results on consecutive integers (1976), p. 273 (PDF p. 3).
+
+## Definitions and assumptions
+
+For a positive integer $k$, call $m+1,\ldots,m+k$ a qualifying block of length $k$ if, for every integer $i$ with $1\le i\le k$, some prime $p>k$ divides $m+i$. The integer $m\ge 0$ is the predecessor of the first term. For a positive integer $n$, let $K(n)$ be the largest such length with $m\le n$, taking $K(n)=0$ if there is no such block. Any qualifying block has $k\le m$. All logarithms are natural.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
